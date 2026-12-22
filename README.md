@@ -1,9 +1,3 @@
-## Hi there 👋
-
-<!--
-**senthalirselvakumar/senthalirselvakumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 # Hi, I’m Senthalir S 👋
 
 **Mechatronics Engineering student (3rd year) at Sri Krishna College of Engineering and Technology, Coimbatore**
